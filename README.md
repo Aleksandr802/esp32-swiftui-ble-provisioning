@@ -3,6 +3,8 @@
 A minimal iOS app and ESP32 firmware that put a new device on Wi-Fi over Bluetooth LE.
 The phone sends the network name and password over an encrypted session, the device joins the network, and the app shows its IP address.
 
+![Demo: scan, connect, send Wi-Fi details, device online](docs/media/demo.gif)
+
 - **Firmware:** one C file on ESP-IDF's own `wifi_provisioning` (BLE, Security 1). Made and tested for the original ESP32.
 - **iOS app:** one SwiftUI screen. Swift 6, iOS 17+. The only dependency is SwiftProtobuf.
 - No cloud, no accounts, no analytics. MIT license.
