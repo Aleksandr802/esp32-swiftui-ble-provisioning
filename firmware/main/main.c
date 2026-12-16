@@ -17,6 +17,8 @@
 #include "esp_netif.h"
 #include "esp_wifi.h"
 #include "nvs_flash.h"
+#include "protocomm_ble.h"
+#include "protocomm_security.h"
 #include "wifi_provisioning/manager.h"
 #include "wifi_provisioning/scheme_ble.h"
 
@@ -69,6 +71,19 @@ static void on_event(void *arg, esp_event_base_t base, int32_t id, void *data)
         default:
             break;
         }
+    } else if (base == PROTOCOMM_TRANSPORT_BLE_EVENT && id == PROTOCOMM_TRANSPORT_BLE_CONNECTED) {
+        ESP_LOGI(TAG, "Phone connected");
+    } else if (base == PROTOCOMM_TRANSPORT_BLE_EVENT && id == PROTOCOMM_TRANSPORT_BLE_DISCONNECTED && data != NULL) {
+        /* ESP-IDF posts this twice; only one has details (data != NULL). */
+        ESP_LOGI(TAG, "Phone disconnected");
+    } else if (base == PROTOCOMM_SECURITY_SESSION_EVENT) {
+        if (id == PROTOCOMM_SECURITY_SESSION_SETUP_OK) {
+            ESP_LOGI(TAG, "Secure session started");
+        } else if (id == PROTOCOMM_SECURITY_SESSION_CREDENTIALS_MISMATCH) {
+            ESP_LOGW(TAG, "Wrong PoP from the app");
+        } else {
+            ESP_LOGW(TAG, "Secure session failed");
+        }
     } else if (base == WIFI_EVENT && id == WIFI_EVENT_STA_START && s_keep_connected) {
         esp_wifi_connect();
     } else if (base == WIFI_EVENT && id == WIFI_EVENT_STA_DISCONNECTED && s_keep_connected) {
@@ -103,6 +118,8 @@ void app_main(void)
     ESP_ERROR_CHECK(esp_event_handler_register(WIFI_PROV_EVENT, ESP_EVENT_ANY_ID, on_event, NULL));
     ESP_ERROR_CHECK(esp_event_handler_register(WIFI_EVENT, ESP_EVENT_ANY_ID, on_event, NULL));
     ESP_ERROR_CHECK(esp_event_handler_register(IP_EVENT, IP_EVENT_STA_GOT_IP, on_event, NULL));
+    ESP_ERROR_CHECK(esp_event_handler_register(PROTOCOMM_TRANSPORT_BLE_EVENT, ESP_EVENT_ANY_ID, on_event, NULL));
+    ESP_ERROR_CHECK(esp_event_handler_register(PROTOCOMM_SECURITY_SESSION_EVENT, ESP_EVENT_ANY_ID, on_event, NULL));
 
     wifi_prov_mgr_config_t prov_cfg = {
         .scheme = wifi_prov_scheme_ble,

@@ -1,0 +1,413 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BC1F23DA0EA81C94AA540C5 /* WiFiConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05FA6B7181E1EAF99D22E34F /* WiFiConfig.swift */; };
+		2CB0945B99BC359C7E067062 /* Provisioner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F868179CEFD5CA085B1C93AD /* Provisioner.swift */; };
+		31FE093CB748992F73A8579A /* SetupModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DAFEBD2D8119BB0A8C6C43B /* SetupModel.swift */; };
+		3341C620BDBC246338824515 /* LiteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EA27627B8CF8E6A627B7957 /* LiteApp.swift */; };
+		37D124BB2B768880550C4A24 /* wifi_config.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAC45BB3990203C45582AE71 /* wifi_config.pb.swift */; };
+		3BD1C6DD8123D009292A5768 /* sec2.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = D94CCE586887A7A5D6628C4E /* sec2.pb.swift */; };
+		58675FC48DC4CC0551ED3270 /* LiteError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EBB8B8DE43C6030E6AC1085 /* LiteError.swift */; };
+		5A8B8954ECE7689C6AAB4053 /* wifi_constants.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 419FCA20DE163FB13B8D5812 /* wifi_constants.pb.swift */; };
+		6E25DE8E838EC8009AC925FC /* constants.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = E098251A2D831AA1D7489F3C /* constants.pb.swift */; };
+		8750D0FFE0863BE246FAD556 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7398EC3FAD73951FB6C19B74 /* ContentView.swift */; };
+		87A7C3FDC3577602B9B7AA92 /* sec0.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC7EE947E03D8018B54482AC /* sec0.pb.swift */; };
+		9388D81F3742D7D09C2A3F17 /* sec1.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90F16A9E978F3652DFA748F3 /* sec1.pb.swift */; };
+		B078761BDD91B72A0356D393 /* SwiftProtobuf in Frameworks */ = {isa = PBXBuildFile; productRef = EE1F080C7F563AD1C981D778 /* SwiftProtobuf */; };
+		C621AA4A8DCA44D27192B118 /* Security1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D75FE9728BE431B22B4A45A /* Security1.swift */; };
+		D26112BA93471EDE757C82E1 /* session.pb.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8D7CEE7B60EEE8D5B84990B /* session.pb.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05FA6B7181E1EAF99D22E34F /* WiFiConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WiFiConfig.swift; sourceTree = "<group>"; };
+		1D75FE9728BE431B22B4A45A /* Security1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Security1.swift; sourceTree = "<group>"; };
+		1DAFEBD2D8119BB0A8C6C43B /* SetupModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupModel.swift; sourceTree = "<group>"; };
+		2E31F7578812515713166499 /* BLEProvisioningLite.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BLEProvisioningLite.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		419FCA20DE163FB13B8D5812 /* wifi_constants.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = wifi_constants.pb.swift; sourceTree = "<group>"; };
+		4EBB8B8DE43C6030E6AC1085 /* LiteError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiteError.swift; sourceTree = "<group>"; };
+		7398EC3FAD73951FB6C19B74 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8EA27627B8CF8E6A627B7957 /* LiteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiteApp.swift; sourceTree = "<group>"; };
+		90F16A9E978F3652DFA748F3 /* sec1.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = sec1.pb.swift; sourceTree = "<group>"; };
+		BC7EE947E03D8018B54482AC /* sec0.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = sec0.pb.swift; sourceTree = "<group>"; };
+		D94CCE586887A7A5D6628C4E /* sec2.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = sec2.pb.swift; sourceTree = "<group>"; };
+		E098251A2D831AA1D7489F3C /* constants.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = constants.pb.swift; sourceTree = "<group>"; };
+		EAC45BB3990203C45582AE71 /* wifi_config.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = wifi_config.pb.swift; sourceTree = "<group>"; };
+		F868179CEFD5CA085B1C93AD /* Provisioner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Provisioner.swift; sourceTree = "<group>"; };
+		F8D7CEE7B60EEE8D5B84990B /* session.pb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = session.pb.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		26D9E49CFD1DBC371244DB2C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B078761BDD91B72A0356D393 /* SwiftProtobuf in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		19D5D57BAFCC912F244CDD6D /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4EBB8B8DE43C6030E6AC1085 /* LiteError.swift */,
+				F868179CEFD5CA085B1C93AD /* Provisioner.swift */,
+				1D75FE9728BE431B22B4A45A /* Security1.swift */,
+				05FA6B7181E1EAF99D22E34F /* WiFiConfig.swift */,
+				2B054A1ED4322D48B779F541 /* Proto */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		2B054A1ED4322D48B779F541 /* Proto */ = {
+			isa = PBXGroup;
+			children = (
+				C7A5F5151C2612C60A438A7E /* Generated */,
+			);
+			path = Proto;
+			sourceTree = "<group>";
+		};
+		5791BB64C92CCDA3AFFD681C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7398EC3FAD73951FB6C19B74 /* ContentView.swift */,
+				8EA27627B8CF8E6A627B7957 /* LiteApp.swift */,
+				1DAFEBD2D8119BB0A8C6C43B /* SetupModel.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9DDA35DFA2D336CE35F618AC = {
+			isa = PBXGroup;
+			children = (
+				5791BB64C92CCDA3AFFD681C /* App */,
+				19D5D57BAFCC912F244CDD6D /* Core */,
+				DFE0082B699FF691F6673297 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C7A5F5151C2612C60A438A7E /* Generated */ = {
+			isa = PBXGroup;
+			children = (
+				E098251A2D831AA1D7489F3C /* constants.pb.swift */,
+				BC7EE947E03D8018B54482AC /* sec0.pb.swift */,
+				90F16A9E978F3652DFA748F3 /* sec1.pb.swift */,
+				D94CCE586887A7A5D6628C4E /* sec2.pb.swift */,
+				F8D7CEE7B60EEE8D5B84990B /* session.pb.swift */,
+				EAC45BB3990203C45582AE71 /* wifi_config.pb.swift */,
+				419FCA20DE163FB13B8D5812 /* wifi_constants.pb.swift */,
+			);
+			path = Generated;
+			sourceTree = "<group>";
+		};
+		DFE0082B699FF691F6673297 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2E31F7578812515713166499 /* BLEProvisioningLite.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		20DE7C509D0061047A52A8AF /* BLEProvisioningLite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9E3F02AD6D29717BD1430F90 /* Build configuration list for PBXNativeTarget "BLEProvisioningLite" */;
+			buildPhases = (
+				3630871D1BEBDAF4ED284ECD /* Sources */,
+				26D9E49CFD1DBC371244DB2C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BLEProvisioningLite;
+			packageProductDependencies = (
+				EE1F080C7F563AD1C981D778 /* SwiftProtobuf */,
+			);
+			productName = BLEProvisioningLite;
+			productReference = 2E31F7578812515713166499 /* BLEProvisioningLite.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D49D561F2B8D5AD419FD867A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					20DE7C509D0061047A52A8AF = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3A41B25E129E522DE1623845 /* Build configuration list for PBXProject "BLEProvisioningLite" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9DDA35DFA2D336CE35F618AC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DC3DA241D7A018846EEE0F07 /* XCRemoteSwiftPackageReference "swift-protobuf" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DFE0082B699FF691F6673297 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				20DE7C509D0061047A52A8AF /* BLEProvisioningLite */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3630871D1BEBDAF4ED284ECD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8750D0FFE0863BE246FAD556 /* ContentView.swift in Sources */,
+				3341C620BDBC246338824515 /* LiteApp.swift in Sources */,
+				58675FC48DC4CC0551ED3270 /* LiteError.swift in Sources */,
+				2CB0945B99BC359C7E067062 /* Provisioner.swift in Sources */,
+				C621AA4A8DCA44D27192B118 /* Security1.swift in Sources */,
+				31FE093CB748992F73A8579A /* SetupModel.swift in Sources */,
+				0BC1F23DA0EA81C94AA540C5 /* WiFiConfig.swift in Sources */,
+				6E25DE8E838EC8009AC925FC /* constants.pb.swift in Sources */,
+				87A7C3FDC3577602B9B7AA92 /* sec0.pb.swift in Sources */,
+				9388D81F3742D7D09C2A3F17 /* sec1.pb.swift in Sources */,
+				3BD1C6DD8123D009292A5768 /* sec2.pb.swift in Sources */,
+				D26112BA93471EDE757C82E1 /* session.pb.swift in Sources */,
+				37D124BB2B768880550C4A24 /* wifi_config.pb.swift in Sources */,
+				5A8B8954ECE7689C6AAB4053 /* wifi_constants.pb.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1CDB61EE452FF69D679C1A98 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BLE Setup Lite";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Bluetooth is used to find your device and send it your Wi-Fi details.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.bleprovisioninglite;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		268C36C46322F7AC77EEB179 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		5F9CD3A78FF23250EC44C596 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "BLE Setup Lite";
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Bluetooth is used to find your device and send it your Wi-Fi details.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.bleprovisioninglite;
+				SDKROOT = iphoneos;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6301E47E7FAEE602D9E3A41D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A41B25E129E522DE1623845 /* Build configuration list for PBXProject "BLEProvisioningLite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6301E47E7FAEE602D9E3A41D /* Debug */,
+				268C36C46322F7AC77EEB179 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9E3F02AD6D29717BD1430F90 /* Build configuration list for PBXNativeTarget "BLEProvisioningLite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1CDB61EE452FF69D679C1A98 /* Debug */,
+				5F9CD3A78FF23250EC44C596 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DC3DA241D7A018846EEE0F07 /* XCRemoteSwiftPackageReference "swift-protobuf" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-protobuf.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.41.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EE1F080C7F563AD1C981D778 /* SwiftProtobuf */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DC3DA241D7A018846EEE0F07 /* XCRemoteSwiftPackageReference "swift-protobuf" */;
+			productName = SwiftProtobuf;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D49D561F2B8D5AD419FD867A /* Project object */;
+}
