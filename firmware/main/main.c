@@ -141,7 +141,7 @@ void app_main(void)
         return;
     }
 
-    /* Name the device after the last 3 bytes of its MAC, e.g. PROV_7028B4. */
+    /* Name the device after the last 3 bytes of its MAC, e.g. PROV_A1B2C3. */
     uint8_t mac[6];
     ESP_ERROR_CHECK(esp_read_mac(mac, ESP_MAC_WIFI_STA));
     char name[16];
