@@ -95,6 +95,8 @@ struct ContentView: View {
                         Task { await model.send() }
                     }
                     .disabled(!model.canSend)
+                    // A form keeps the icon blue and the text white when a button is off, so it looks ready to tap.
+                    .foregroundStyle(model.canSend ? AnyShapeStyle(.tint) : AnyShapeStyle(.secondary))
                 }
             }
         } header: {
